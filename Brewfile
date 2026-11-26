@@ -83,8 +83,6 @@ cask "syntax-highlight"
 cask "sublime-text"
 cask "wezterm"
 # Install and switch between multiple versions of Xcode
-cask "wispr-flow"
-# Install and switch between multiple versions of Xcode
 cask "xcodes-app"
 # Gecko-based web browser
 cask "zen"
